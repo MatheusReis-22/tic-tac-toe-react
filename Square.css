@@ -1,0 +1,1 @@
+.square{width:clamp(82px,22vw,110px);height:clamp(82px,22vw,110px);border:2px solid #cbd5e1;border-radius:12px;background:white;font-size:2.5rem;font-weight:700;color:#2563eb;cursor:pointer}.square:hover{background:#eff6ff}
